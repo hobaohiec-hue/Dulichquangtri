@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Du lịch Văn hóa Bru – Vân Kiều – Pa Cô</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container">
+            <div class="logo">🌿 TOUR BRU-VÂN KIỀU</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Trang chủ</a></li>
+                    <li><a href="#itinerary">Lộ trình</a></li>
+                    <li><a href="#map">Bản đồ</a></li>
+                    <li><a href="#booking" class="btn-nav">Đặt Tour</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Khám Phá Văn Hóa <br> Bru – Vân Kiều – Pa Cô</h1>
+                <p>Trải nghiệm thiên nhiên hùng vĩ và bản sắc độc đáo tại Quảng Trị</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">Đặt Tour Ngay</a>
+                    <a href="#itinerary" class="btn btn-outline">Xem Lộ Trình</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="itinerary" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Lộ Trình Tour Đặc Sắc</h2>
+            
+            <div class="tour-grid">
+                <div class="tour-card green-tour">
+                    <div class="tour-header">
+                        <h3>🟢 TOUR 1 NGÀY</h3>
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Hướng Hóa – Đakrông</span>
+                    </div>
+                    <div class="tour-body">
+                        <ul>
+                            <li><strong>Sáng:</strong> Nhà sàn, dệt thổ cẩm, ẩm thực bản địa.</li>
+                            <li><strong>Trưa:</strong> Ăn trưa tại bản (11:30).</li>
+                            <li><strong>Chiều:</strong> Suối, thác, trò chơi dân gian.</li>
+                            <li><strong>19:30:</strong> Kết thúc hành trình.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tour-card yellow-tour">
+                    <div class="tour-header">
+                        <h3>🟡 TOUR 2 NGÀY 1 ĐÊM</h3>
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Nhà đày Lao Bảo - Tà Cơn</span>
+                    </div>
+                    <div class="tour-body">
+                        <ul>
+                            <li><strong>Ngày 1:</strong> Sân bay Tà Cơn, Bản Vân Kiều, Động Prai. Tối đốt lửa trại.</li>
+                            <li><strong>Ngày 2:</strong> Cầu treo Đakrông, tắm Suối nước nóng.</li>
+                        </ul>
+                    </div>
+                </div>
+
+              </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="map" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Bản Đồ Điểm Đến</h2>
+            <p class="text-center">Các điểm: Hướng Hóa, Lao Bảo, Tà Cơn, Đakrông, Động Prai, Điện gió Amacao</p>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243647.0816966141!2d106.67807851212876!3d16.633390216646547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31405e3230a6c0c7%3A0xb3538422896677!2zSFMgbmdIw7NhLCBRdeG6o25nIFRy4buLCBWaWV0bmFt!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section-padding">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2>Đặt Vé & Tính Giá</h2>
+                    <p>Chọn lịch trình phù hợp với nhóm của bạn. Hệ thống sẽ tự động tính toán chi phí tốt nhất.</p>
+                    
+                    <div class="price-box">
+                        <h3>Tổng Chi Phí Dự Kiến</h3>
+                        <div id="total-price" class="total-price">1.200.000 VNĐ</div>
+                        <p class="note">*Đã bao gồm hướng dẫn viên, ăn uống và vé tham quan.</p>
+                    </div>
+                </div>
+
+                <div class="booking-form-container">
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="fullname">Họ và tên</label>
+                            <input type="text" id="fullname" placeholder="Nguyễn Văn A" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Số điện thoại</label>
+                                <input type="tel" id="phone" placeholder="09xxxxxxxxx" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="example@mail.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Ngày khởi hành</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tour-type">Chọn Tour</label>
+                                <select id="tour-type" onchange="calculatePrice()">
+                                    <option value="1day">Tour 1 Ngày</option>
+                                    <option value="2day">Tour 2N1Đ</option>
+     </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="people-count">Số người</label>
+                                <select id="people-count" onchange="calculatePrice()">
+                                    <option value="4">4 người</option>
+                                    <option value="8">8 người</option>
+                                    <option value="12">12 người</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Xác Nhận Đặt Tour</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Du lịch Văn hóa Bru – Vân Kiều – Pa Cô. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
